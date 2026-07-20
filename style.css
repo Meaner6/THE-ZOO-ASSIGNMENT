@@ -1,0 +1,42 @@
+img{
+    float: right;
+    width: 200px;
+    height: auto;
+    border: 1px solid #000;
+   
+}
+.main.p{
+    float: left;
+    width: 600px;
+}
+body{
+    background-color: #dfcba3;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #2b2b2b;
+    margin: 3;
+    padding: 20px;
+}
+.header h1{font-size: 3rem;
+    margin-bottom: 5px;
+}
+.Menu ul{
+    margin-bottom: 5px;
+}
+.header h4{
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+footer{
+    margin-top: 40px;.
+    padding-top: 15px;
+    line-height: 1;
+ }
+.footer .association-link{
+    color: green;
+}
+.footer .email-link{
+    color: green;
+}
+nav ul li a{
+color: green;
+}
